@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hiennguyen-tth.github.io/gieo-que-tet/sitemap.xml
